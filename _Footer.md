@@ -1,1 +1,1 @@
-https://weingarten-baden.dlrg.de/
+[DLRG Ortgruppe Weingarten (Baden)](https://weingarten-baden.dlrg.de/) — [Impressum](https://weingarten-baden.dlrg.de/impressum/) ­— Dies ist keine offizielle Seite der Ortsgruppe
