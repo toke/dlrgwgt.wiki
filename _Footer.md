@@ -1,1 +1,1 @@
-[DLRG Ortgruppe Weingarten (Baden)](https://weingarten-baden.dlrg.de/) — [Impressum](https://weingarten-baden.dlrg.de/impressum/) ­— Dies ist keine offizielle Seite der Ortsgruppe
+[DLRG Ortgruppe Weingarten (Baden)](https://weingarten-baden.dlrg.de/) — [Impressum](https://weingarten-baden.dlrg.de/impressum/) ­— Dieses Github-WIKI ist keine offizielle Seite der Ortsgruppe
